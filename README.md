@@ -1,5 +1,9 @@
 # コメントワーク（Comment Work）
 
+## [v2.0.2 のダウンロード](https://github.com/youtotto/comment-work/releases/tag/v2.0.2)
+
+初回設定ガイドを追加しました。よく使うコメントをテンプレートに登録する手順を案内します。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 kintone のコメントを、業務の記録としてもっと使いやすくする無料の kintone プラグインです。よく使うコメントのテンプレート、レコードの値の差し込み、ステータスが変わったときのコメントが使えます。
 
 - 🆓 無料・MIT License
@@ -18,11 +22,11 @@ kintone のコメントを、業務の記録としてもっと使いやすくす
 
 | ファイル | 用途 |
 |---|---|
-| `comment-work-2.0.0-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `comment-work-2.0.0-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
-| `comment-work-2.0.0-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
+| `comment-work-2.0.2-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `comment-work-2.0.2-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
+| `comment-work-2.0.2-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
 | `SHA256SUMS.txt` | 上記 ZIP の SHA-256 |
 
-kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `comment-work-2.0.0-free-plugin.zip` を ZIP のまま選びます。
+kintone への読み込みは、kintone システム管理 →「プラグイン」→「読み込む」で `comment-work-2.0.2-free-plugin.zip` を ZIP のまま選びます。
 
 ## 主な機能
 
@@ -37,7 +41,7 @@ kintone への読み込みは、kintone システム管理 →「プラグイン
 
 ## 使い方
 
-1. kintone のシステム管理 →「プラグイン」→「読み込む」で `comment-work-2.0.0-free-plugin.zip` を ZIP のまま読み込みます
+1. kintone のシステム管理 →「プラグイン」→「読み込む」で `comment-work-2.0.2-free-plugin.zip` を ZIP のまま読み込みます
 2. アプリの設定 →「プラグイン」で「コメントワーク」を追加し、歯車アイコンから設定画面を開きます
 3. テンプレートやステータス連動のルールを作って「保存」し、アプリを更新します
 4. レコードの詳細画面のボタン（初期値「コメントテンプレート」）からテンプレートを使います
